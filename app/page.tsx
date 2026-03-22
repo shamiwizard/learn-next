@@ -30,11 +30,10 @@ export default function Home() {
 
 function Post(post: object) {
   return <Link href={`/posts/${post.id}`} key={post.id}>
-  <div className="post w-2xl text-center border rounded-lg border-gray-700 p-5 relative">
+     <div className="post w-2xl text-center border rounded-lg border-gray-700 p-5 relative">
         <Image src={post.img} alt={post.title} className="inline pb-3" width={1000} height={1000} />
         <h1 className="pb-3">{post.title}</h1>
         <p>{post.description}</p>
       </div>
-      </Link>
-
+  </Link>
 }
